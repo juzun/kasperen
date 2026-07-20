@@ -17,4 +17,5 @@ dependencies = [
 dev = [
     "nbformat>=5.10.4",
     "ipykernel<7",
+    "nbstripout>=0.9.1",
 ]
